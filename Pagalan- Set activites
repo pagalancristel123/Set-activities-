@@ -1,0 +1,39 @@
+# 🔹 Activity 1: Remove Duplicates
+numbers = [1, 2, 2, 3, 4, 4, 5]
+
+unique_numbers = set(numbers)
+print(unique_numbers)
+
+
+# 🔹 Activity 2: Add and Remove
+fruits = {"apple", "banana"}
+
+# Add "orange"
+fruits.add("orange")
+
+# Remove "banana"
+fruits.remove("banana")
+
+print(fruits)
+
+
+# 🔹 Activity 3: Set Operations
+A = {1, 2, 3}
+B = {3, 4, 5}
+
+# Union (all values)
+print("Union:", A | B)
+
+# Intersection (common values)
+print("Intersection:", A & B)
+
+
+# 🔹 Activity 4 (Challenge): Common Students
+classA = {"John", "Ana", "Mark"}
+classB = {"Ana", "Mark", "Liza"}
+
+# Students in BOTH classes
+print("Common students:", classA & classB)
+
+# ALL students
+print("All students:", classA | classB)
